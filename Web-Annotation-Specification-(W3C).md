@@ -8,4 +8,5 @@ The specification provides both a conceptual model that accommodates these use c
 
 For detailed information, please look at the following links:
 1. [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)
+
 2. [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/)
