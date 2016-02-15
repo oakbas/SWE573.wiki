@@ -7,6 +7,7 @@ The Web Annotation Data Model specification describes a structured model and for
 The specification provides both a conceptual model that accommodates these use cases, and the vocabulary of terms that represents it. A specific JSON format is recommended for ease of creation and consumption of the annotations.
 
 For detailed information, please look at the following links:
+
 1. [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)
 
 2. [Web Annotation Protocol](https://www.w3.org/TR/annotation-protocol/)
