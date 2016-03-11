@@ -5,7 +5,7 @@
 | Version |      Date      |  Reason For Changes | Wiki Change List Number | Author |
 |----------|:-------------:|:------:|:----:|-----:|
 | 1.0  | 23.02.2016   | First version is created | [08940cc](https://github.com/oakbas/SWE573/wiki/Software-Requirements-Specification/08940ccb1293c723d30efb338ab0b27b0c257723) | oakbas |
-| 2.0  | 11.03.2016   | Requirement Refinement | - | oakbas |
+| 2.0  | 11.03.2016   | Requirement Refinement | [e64a493](https://github.com/oakbas/SWE573/wiki/Software-Requirements-Specification/08940ccb1293c723d30efb338ab0b27b0c257723) | oakbas |
 
 * Versions are not increased by every Wiki change. Version changes will be done after the review done at each course. 
 
