@@ -5,9 +5,9 @@
 | Version |      Date      |  Reason For Changes | Wiki Change List Number | Author |
 |----------|:-------------:|:------:|:----:|-----:|
 | 1.0  | 23.02.2016   | First version is created | - | oakbas |
+| 2.0  | 11.03.2016   | Requirement Refinement | - | oakbas |
 
-* Versions are not increased by every Wiki change. Version changes will be done after the review done at each course.  
-* Version 1.0 has not been finalized yet. 
+* Versions are not increased by every Wiki change. Version changes will be done after the review done at each course. 
 
 ### 1. Introduction
 
@@ -17,7 +17,9 @@ The objective of this document is to describe the requirements of software syste
 
 #### 1.2 Document Definitions, Acronyms and Abbreviations
 
-FC: Food Cooperation     
+FC: Food Cooperation
+Public User: Web site is open to public use.
+Member: These are the people from Bogazici University, must have @boun.edu.tr mail address to able to sign up.    
 SRS: Software Requirement Specification    
 SWE – Software Engineering
 
@@ -40,14 +42,17 @@ Food Cooperation System aims to sell food items which are produced and distribut
 
 ##### 2.1.1 Description
 
-Each product in the product catalog has a description that gives information about the item, its size, its price, category, and producer. Moreover, it gives information about how it is produced.
+Each product in the product catalog has an image and forward link to the description that gives information about the item, its unit, its unit price, its belonging category, and its producer, its rate. Moreover, it gives information about how it is produced if it is stated.
 
 ##### 2.1.2 Functional Requirements
 
-REQ-1: System shall show the description of each item.   
-REQ-2: Description shall include information about the item, its price, category and producer and how it is produced.    
-REQ-3: System shall share comments of members about each item.   
-REQ-4: System shall share rates about the product.    
+REQ-1.1: System shall have product catalog which shows abstract information about the products and also forward users to the pages of each items which include detailed description.  
+REQ-1.2: Description shall include information about the item, its unit size, its unit price, its category and producer and how it is produced.   
+REQ-1.3: Product catalog shall be filtered, according to the item types such as cheese or tomato sauce, or organic or not.
+REQ-1.4: System shall provide search functionality.
+REQ-1.5: System shall share comments of members about each item.  Comments are written only by the members. 
+REQ-1.6: System shall share rates about the product. Rates can be done only the members who buy the item.
+REQ-1.7: System shall recommend the other items, when user look at the description page of the items.
 
 #### 2.2	Member Profile
 
@@ -57,10 +62,14 @@ Members can give information about themselves and set privacy as to which field 
 
 ##### 2.2.2 Functional Requirements
 
-REQ-1: Members shall create a profile and give information about themselves.    
-REQ-2: Members shall be able to set privacy as to which field can be seen by public or other members or nobody.    
-REQ-3: Members shall see the products they bought.    
-REQ-4: System shall send the announcements to members about new products.   
+REQ-2.1: Members shall create a profile and give information about their name, surname, username, email, password, bio, birthdate, phone. 
+REQ-2.2: A user must have a @boun.edu.tr email address to be able to sign up. 
+REQ-2.3: After sign up, members must give the membership fee by hand to complete the membership process.
+REQ-2.4: After sign up, system shall notify the user about the seller,stocker and packager trainings. Members must complete these trainings in order to do volunteer work.  
+REQ-2.3: Members shall be able to set privacy as to which field can be seen by public or other members or nobody.
+REQ-2.4: Members have reporting page, where they are able to see the products they bought, and rate them.
+REQ-2.5: System shall provide graphs in a time interval which user selects, shows buying and product distribution.
+REQ-2.6: Members is able to update their profile information.  
 
 #### 2.3	Volunteer Work Management
 
