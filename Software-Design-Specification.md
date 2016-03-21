@@ -69,16 +69,34 @@ Web page hierarchy for user is shown below, blue pages are public and green page
 
 There is not a restriction to register the system, but members have some specific features such as product discount, buying history, event creation or attending volunteer work. In order to register to the system, user must sign up and send the form. But in order to complete membership, user must pay money and take volunteer work training.
 
-**Activity Diagram**   
+######Activity Diagram   
 Activity diagram is shown below:
 
 ![membership_ad](https://cloud.githubusercontent.com/assets/15357336/13919684/ad898c2a-ef77-11e5-9943-5ddc8d966abd.png)
 
-**UI Elements**
+######UI Elements
 
 Mockup diagram for sign up is shown below:
 
 ![signuppage](https://cloud.githubusercontent.com/assets/15357336/13919774/255ae1b8-ef78-11e5-8f55-9644dbfbf81a.png)
 
+##### 3.2 Buy A Product
+
+System does not support buy the products online, users must physically at the FC. Users can look at the product catalog and detailed description of the items. Buying session is at weekdays between 13.00-13.30 and 17.00-17.30. Selling is done by volunteer members. Members has a specific discount rate.
+
+######Activity Diagram   
+Activity diagram is shown below:
+
+![buyproduct_ad](https://cloud.githubusercontent.com/assets/15357336/13921143/294819d8-ef7f-11e5-97f0-f05f7ae7da75.png)
+
+######UI Elements
+
+Mockup diagram for Product Catalog Page is shown below:
+
+![producerdescpage](https://cloud.githubusercontent.com/assets/15357336/13921167/3f90f3fe-ef7f-11e5-9d9f-81806bad8cdd.png)
+
+Mockup diagram for Product Description Page is shown below:
+
+![producerdescpage](https://cloud.githubusercontent.com/assets/15357336/13921189/5d24ff46-ef7f-11e5-983a-0d500c62afff.png)
 
 #### 4. Design Decisions And Tradeoffs
