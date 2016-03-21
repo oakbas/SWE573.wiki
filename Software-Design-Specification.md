@@ -58,6 +58,27 @@ Backend functionalities developed by using Spring Boot Framework. The Model View
 ##### 2.2.3 User Interface
 Design will be done using AngularJs and Bootstrap. UI elements for each page will be explained under each feature, in section-3, Detailed Description of The Features.
 
+###### Webpage Hierarchy
+Web page hierarchy for user is shown below, blue pages are public and green pages are visible for the registered users.
+
+![webpagehierarchy_diagram](https://cloud.githubusercontent.com/assets/15357336/13919597/149dd246-ef77-11e5-8b42-b17ebab08713.png)
+
 #### 3. Detailed Description Of Features
+
+##### 3.1 Sign Up
+
+There is not a restriction to register the system, but members have some specific features such as product discount, buying history, event creation or attending volunteer work. In order to register to the system, user must sign up and send the form. But in order to complete membership, user must pay money and take volunteer work training.
+
+**Activity Diagram**   
+Activity diagram is shown below:
+
+![membership_ad](https://cloud.githubusercontent.com/assets/15357336/13919684/ad898c2a-ef77-11e5-9943-5ddc8d966abd.png)
+
+**UI Elements**
+
+Mockup diagram for sign up is shown below:
+
+![signuppage](https://cloud.githubusercontent.com/assets/15357336/13919774/255ae1b8-ef78-11e5-8f55-9644dbfbf81a.png)
+
 
 #### 4. Design Decisions And Tradeoffs
