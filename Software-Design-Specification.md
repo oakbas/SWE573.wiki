@@ -27,7 +27,7 @@ This software project is to develop a web application for the purpose automation
 App: Application   
 BU: Bogazici University   
 Coop: Cooperative    
-ER: Entity - Relationship
+ER: Entity - Relationship   
 FC: Food Cooperation    
 MVC: Model View Controller     
 UI: User Interface    
