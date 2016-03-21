@@ -43,12 +43,14 @@ UI: User Interface
 
 System architecture schema is below:   
 
+![systemoverview_diagram](https://cloud.githubusercontent.com/assets/15357336/13919145/6c17bc9c-ef74-11e5-8f0a-ca72fc58842b.png)
 
 #### 2.2 Structure And Relationships
 
 ##### 2.2.1 Database
-MySQL databased is used. Entitiy-Relationship diagram is shown below:
+MySQL databased is used. Entitiy-Relationship diagram is shown below:    
 
+![er_diagram](https://cloud.githubusercontent.com/assets/15357336/13919194/af2d236e-ef74-11e5-8774-154b69fc6edd.png)
 
 ##### 2.2.2 Web Service
 Backend functionalities developed by using Spring Boot Framework. The Model View Controller pattern will be used.
