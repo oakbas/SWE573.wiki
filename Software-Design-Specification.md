@@ -43,7 +43,7 @@ UI: User Interface
 
 System architecture schema is below:   
 
-![systemoverview_diagram](https://cloud.githubusercontent.com/assets/15357336/13919145/6c17bc9c-ef74-11e5-8f0a-ca72fc58842b.png)
+![systemoverview_diagram](https://cloud.githubusercontent.com/assets/15357336/13920835/a27f72d0-ef7d-11e5-89ad-a78c8e747e34.png)
 
 #### 2.2 Structure And Relationships
 
