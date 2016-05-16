@@ -38,8 +38,11 @@ This software project is to develop a web application for the purpose automation
 10. There must be a place that describes the cooperative (About Us).       
 ## 3. Known Issues, Limitations & Restrictions
 ### 3.1. Known Issues  
-Testing And Validation:
-Unit tests does not cover whole project. Only one specific page is covered by unit tests.
+**1. Testing And Validation:**
+Unit tests does not cover whole project. Only one specific page is covered by unit tests.    
+**2. Event Functionality**
+Event page is not completed. It is not at the top priority. It will be done as an enhancement for the next release.
+See the issue: [Issue#10: Event Func](https://github.com/oakbas/SWE573/issues/10)    
 ### 3.2. Dependencies
 **Web Application Dependencies**     
 1. Angular-ui/bootstrap Library: This library contains a set of native AngularJS directives based on Bootstrap's markup and CSS.    
