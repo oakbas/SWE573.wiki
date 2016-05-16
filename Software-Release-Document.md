@@ -38,6 +38,8 @@ This software project is to develop a web application for the purpose automation
 10. There must be a place that describes the cooperative (About Us).       
 ## 3. Known Issues, Limitations & Restrictions
 ### 3.1. Known Issues  
+Testing And Validation:
+Unit tests does not cover whole project. Only one specific page is covered by unit tests.
 ### 3.2. Dependencies
 **Web Application Dependencies**     
 1. Angular-ui/bootstrap Library: This library contains a set of native AngularJS directives based on Bootstrap's markup and CSS.    
