@@ -38,8 +38,7 @@ This software project is to develop a web application for the purpose automation
 10. There must be a place that describes the cooperative (About Us).       
 ## 3. Known Issues, Limitations & Restrictions
 ### 3.1. Known Issues  
-### 3.2. Limitations 
-### 3.3. Restrictions
+### 3.2. Dependencies
 ##  4. Deployment Instructions
 ## 5. Related Documentation 
 ### 5.1. Obtaining Documentation
