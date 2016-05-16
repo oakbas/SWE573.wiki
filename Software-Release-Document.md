@@ -39,6 +39,13 @@ This software project is to develop a web application for the purpose automation
 ## 3. Known Issues, Limitations & Restrictions
 ### 3.1. Known Issues  
 ### 3.2. Dependencies
+**Web Application Dependencies**     
+1. Angular-ui/bootstrap Library: This library contains a set of native AngularJS directives based on Bootstrap's markup and CSS.    
+Licence information is here: [Bootstrap Licence](https://github.com/angular-ui/bootstrap/blob/master/LICENSE)    
+2. Ng-map Library: This library contains AngularJS Google Maps directives     
+Licence information is here: [Ng-map Licence](https://github.com/allenhwkim/angularjs-google-maps/blob/master/LICENSE)    
+3. Ng-file-upload Library: This library contains AngularJS directives to upload files with optional FileAPI shim for cross browser support.    
+Licence information is here: [Ng-file-upload Licence](https://github.com/danialfarid/ng-file-upload/blob/master/LICENSE)         
 ##  4. Deployment Instructions
 ## 5. Related Documentation 
 ### 5.1. Obtaining Documentation
