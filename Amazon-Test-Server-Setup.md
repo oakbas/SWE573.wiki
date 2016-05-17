@@ -13,7 +13,7 @@ Chosen platform is AWS Elastic Beanstalk Tomcat platform which includes java 8 w
 
 2. Create war file:
 
-2.1 Change pom.xml. Remove jar with war. Add spring-boot-starter-tomcat dependency. Reimport maven.     
+2.1 Change pom.xml. Replase jar with war. Add spring-boot-starter-tomcat dependency. Reimport maven.     
 2.2 Change application main class. Add:       
 `	@Override
 	protected SpringApplicationBuilder configure(SpringApplicationBuilder application) {         
