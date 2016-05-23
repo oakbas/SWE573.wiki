@@ -44,16 +44,16 @@ You can find detailed requirements document here:
 ### 3.1. Known Issues  
 **1. Testing And Validation:**
 Unit tests is not completed. It will be done as an enhancement for the next release.     
-See the issue: [Issue#27](https://github.com/oakbas/SWE573/issues/27)
-**2. Event Functionality**
+See the issue: [Issue#27](https://github.com/oakbas/SWE573/issues/27)     
+**2. Event Functionality:** 
 Event page is not completed. It is not at the top priority. It will be done as an enhancement for the next release.     
-See the issue: [Issue#10: Event Func](https://github.com/oakbas/SWE573/issues/10)
-**3. Photo Upload Functionality
+See the issue: [Issue#10: Event Func](https://github.com/oakbas/SWE573/issues/10)      
+**3. Photo Upload Functionality:**
 Photo upload is done on the front end but could not be saved on server side.      
 See the issue: [Issue#17](https://github.com/oakbas/SWE573/issues/17)    
-**4. Delete Functionality
-Delete functionality is not added.
-See the issue: [Issue#8](https://github.com/oakbas/SWE573/issues/8)
+**4. Delete Functionality:**
+Delete functionality is not added.     
+See the issue: [Issue#8](https://github.com/oakbas/SWE573/issues/8)      
 ### 3.2. Dependencies
 **Web Application Dependencies**     
 1. Angular-ui/bootstrap Library: This library contains a set of native AngularJS directives based on Bootstrap's markup and CSS.    
