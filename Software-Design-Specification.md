@@ -2,7 +2,8 @@
 
 | Version |      Date      |  Reason For Changes | Wiki Change List Number | Author |
 |----------|:-------------:|:------:|:----:|-----:|
-| 1.0  |22.03.2016| First version is created |  | oakbas |
+| 1.0  |22.03.2016| First version is created | 1769b75 | oakbas |
+| 2.0  |22.03.2016| Files and mockups are added | b5a5949 | oakbas |
 
 ### 1. Introduction
 
