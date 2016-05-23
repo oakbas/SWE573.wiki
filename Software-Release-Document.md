@@ -35,7 +35,11 @@ This software project is to develop a web application for the purpose automation
 7. Members must be able to see the producers, items and their properties, the items they bought, and announcement: such as: “Fresh Eggs from Gebze arrived. Come and get them before they are all gone.”      
 8. Members can give information about themselves and set their privacy as to which fields can be seen by public or other members or nobody.     
 9. Members must be able to comment on items with experiences, recipes, etc. They must also be able to rate item quality on a 5 star scale.    
-10. There must be a place that describes the cooperative (About Us).       
+10. There must be a place that describes the cooperative (About Us).  
+
+You can find detailed requirements document here:   
+[SRS](https://github.com/oakbas/SWE573/wiki/Software-Requirements-Specification)
+     
 ## 3. Known Issues, Limitations & Restrictions
 ### 3.1. Known Issues  
 **1. Testing And Validation:**
@@ -52,5 +56,6 @@ Licence information is here: [Ng-map Licence](https://github.com/allenhwkim/angu
 3. Ng-file-upload Library: This library contains AngularJS directives to upload files with optional FileAPI shim for cross browser support.    
 Licence information is here: [Ng-file-upload Licence](https://github.com/danialfarid/ng-file-upload/blob/master/LICENSE)         
 ##  4. Deployment Instructions
-## 5. Related Documentation 
-### 5.1. Obtaining Documentation
+
+You can find deployment instructions in this document:
+[Amazon Server Deployment](https://github.com/oakbas/SWE573/wiki/Amazon-Test-Server-Setup)
