@@ -93,10 +93,34 @@ Activity diagram is shown below:
 
 Mockup diagram for Product Catalog Page is shown below:
 
-![producerdescpage](https://cloud.githubusercontent.com/assets/15357336/13921167/3f90f3fe-ef7f-11e5-9d9f-81806bad8cdd.png)
+![productcataloguepage](https://cloud.githubusercontent.com/assets/15357336/15467368/cb73f5c2-20e6-11e6-99d0-b0c233866f7d.png)
 
 Mockup diagram for Product Description Page is shown below:
 
+![productdescrpage](https://cloud.githubusercontent.com/assets/15357336/15467383/de08497c-20e6-11e6-8a1f-7148d7d5c5ec.png)
+
+Mockup diagram for Producer Catalog Page is shown below:
+
+![producerdescpage](https://cloud.githubusercontent.com/assets/15357336/13921167/3f90f3fe-ef7f-11e5-9d9f-81806bad8cdd.png)
+
+Mockup diagram for Producer Description Page is shown below:
+
 ![producerdescpage](https://cloud.githubusercontent.com/assets/15357336/13921189/5d24ff46-ef7f-11e5-983a-0d500c62afff.png)
 
-#### 4. Design Decisions And Tradeoffs
+##### 3.3 Volunteer Works
+
+Volunteers can attend stock work or seller work, and are able to save a stock to system or sell a product.
+
+######UI Elements
+
+Mockup diagram for Volunteer Work Page is shown below:
+
+![volunteerworkpage](https://cloud.githubusercontent.com/assets/15357336/15467409/1104786e-20e7-11e6-843b-d8319ea49c70.png)
+
+Mockup diagram for Stock Page is shown below:
+
+![stockpage](https://cloud.githubusercontent.com/assets/15357336/15467416/1b91900a-20e7-11e6-9a43-35d9aef9a123.png)
+
+Mockup diagram for Seller Page is shown below:
+
+![sellerpage](https://cloud.githubusercontent.com/assets/15357336/15467433/2f7c2120-20e7-11e6-97b0-d183d22d8ac8.png)
