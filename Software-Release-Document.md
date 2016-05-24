@@ -24,7 +24,7 @@ This software project is to develop a web application for the purpose automation
 ## 2. System Requirements
 ### 2.1. Operating systems supported
 The purpose of the software project is to develop a web application in an object oriented programming language Java. This application should work at Linux Operating System.  This application should use Tomcat and MySQL database.     
-Java Version: 1.8      
+Java Version: 1.7      
 Tomcat: 8      
 ###  2.2. System requirements
 This software project is to develop a web application for the purpose automation for food cooperation. Requirements of the project can be summarised at the following statements:      
