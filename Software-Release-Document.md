@@ -47,7 +47,7 @@ In the view of product and producer catalog third item image shows smaller than 
 See the issue: [Issue#30](https://github.com/oakbas/SWE573/issues/30)     
 **2. Event Functionality:** 
 Event page is not completed. It is not at the top priority. It will be done as an enhancement for the next release.     
-See the issue: [Issue#10: Event Func](https://github.com/oakbas/SWE573/issues/10)      
+See the issue: [Issue#10](https://github.com/oakbas/SWE573/issues/10)      
 **3. Product Catalog Filter:**
 Product Catalog filter does not work. Select option does not work properly. This is small view page issue, will be done as an enhancement for the next release.         
 See the issue: [Issue#32](https://github.com/oakbas/SWE573/issues/32)    
