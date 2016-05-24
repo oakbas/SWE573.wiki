@@ -2,8 +2,8 @@
 
 | Version |      Date      |  Reason For Changes | Wiki Change List Number | Author |
 |----------|:-------------:|:------:|:----:|-----:|
-| 1.0  |22.03.2016| First version is created | 1769b75 | oakbas |
-| 2.0  |22.03.2016| Files and mockups are added | b5a5949 | oakbas |
+| 1.0  |22.03.2016| First version is created | [version1](https://github.com/oakbas/SWE573/wiki/Software-Design-Specification/0927de1feed9bb3d732c2f207f230860f65297fc) | oakbas |
+| 2.0  |22.05.2016| Files and mockups are added | [version2](https://github.com/oakbas/SWE573/wiki/Software-Requirements-Specification/08940ccb1293c723d30efb338ab0b27b0c257723) | oakbas |
 
 ### 1. Introduction
 
