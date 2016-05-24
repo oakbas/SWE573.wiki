@@ -68,7 +68,9 @@ See the issue: [Issue#35](https://github.com/oakbas/SWE573/issues/35)
 **8. Discount is Hardcode:**
 Discount info is hardcode and %10. Should be edit by admin. This is small view page issue, will be done as an enhancement for the next release.            
 See the issue: [Issue#36](https://github.com/oakbas/SWE573/issues/36)    
-### 3.2. Dependencies
+### 3.2. Dependencies    
+
+Frameworks used to build project is Spring Boot for Server Side. For the web application side AngularJs Framework is used.      
 **Web Application Dependencies**     
 1. Angular-ui/bootstrap Library: This library contains a set of native AngularJS directives based on Bootstrap's markup and CSS.    
 Licence information is here: [Bootstrap Licence](https://github.com/angular-ui/bootstrap/blob/master/LICENSE)    
