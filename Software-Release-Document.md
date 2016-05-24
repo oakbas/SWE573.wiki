@@ -23,7 +23,9 @@ This document provides comprehensive overview of the system requirements, system
 This software project is to develop a web application for the purpose automation for food cooperation. System provides food items based on weight, size, or quantity and description of each item. There is not e-commerce support, all products are sold physically at the cooperative. System has members which have a lots of duties, as in helping to identify producers, selling / packaging / stocking items. System also has a reporting system showing graphs associated with sales, items over a user defined time range.  
 ## 2. System Requirements
 ### 2.1. Operating systems supported
-The purpose of the software project is to develop a web application in an object oriented programming language Java. This application should work at Linux Operating System.  This application should use Tomcat and MySQL database.
+The purpose of the software project is to develop a web application in an object oriented programming language Java. This application should work at Linux Operating System.  This application should use Tomcat and MySQL database.     
+Java Version: 1.7      
+Tomcat: 8      
 ###  2.2. System requirements
 This software project is to develop a web application for the purpose automation for food cooperation. Requirements of the project can be summarised at the following statements:      
 1. Food items sold may be based on weight, size, or quantity. Each item has a description that gives information about the item, its size, its price, category, and producer. Furthermore, it gives information about how it was produced, such as organic, free range, etc.      
