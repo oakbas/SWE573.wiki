@@ -42,18 +42,30 @@ You can find detailed requirements document here:
      
 ## 3. Known Issues, Limitations & Restrictions
 ### 3.1. Known Issues  
-**1. Testing And Validation:**
-Unit tests is not completed. It will be done as an enhancement for the next release.     
-See the issue: [Issue#27](https://github.com/oakbas/SWE573/issues/27)     
+**1. Product and Producer Catalog Third Item View Problem:**
+In the view of product and producer catalog third item image shows smaller than the others. This is small view page issue, will be done as an enhancement for the next release.     
+See the issue: [Issue#30](https://github.com/oakbas/SWE573/issues/30)     
 **2. Event Functionality:** 
 Event page is not completed. It is not at the top priority. It will be done as an enhancement for the next release.     
 See the issue: [Issue#10: Event Func](https://github.com/oakbas/SWE573/issues/10)      
-**3. Photo Upload Functionality:**
-Photo upload is done on the front end but could not be saved on server side.      
-See the issue: [Issue#17](https://github.com/oakbas/SWE573/issues/17)    
+**3. Product Catalog Filter:**
+Product Catalog filter does not work. Select option does not work properly. This is small view page issue, will be done as an enhancement for the next release.         
+See the issue: [Issue#32](https://github.com/oakbas/SWE573/issues/32)    
 **4. Delete Functionality:**
 Delete functionality is not added.     
-See the issue: [Issue#8](https://github.com/oakbas/SWE573/issues/8)      
+See the issue: [Issue#8](https://github.com/oakbas/SWE573/issues/8)    
+**5. Server Side Security:**
+Server side security is not completed. On the web application side user can authenticate with username and password, but a person can access JSON outputs without authenticate.     
+See the issue: [Issue#33](https://github.com/oakbas/SWE573/issues/33)    
+**6. Refresh of Product and Producer Description Page:**
+If you refresh product description page, product shown is lost, because data for current product info is become null. This is small view page issue, will be done as an enhancement for the next release.            
+See the issue: [Issue#34](https://github.com/oakbas/SWE573/issues/34)    
+**7. Product Rating:**
+Rate of product added to server side, but not implemented in web application side. This is small view page issue, will be done as an enhancement for the next release.            
+See the issue: [Issue#35](https://github.com/oakbas/SWE573/issues/35)    
+**8. Discount is Hardcode:**
+Discount info is hardcode and %10. Should be edit by admin. This is small view page issue, will be done as an enhancement for the next release.            
+See the issue: [Issue#36](https://github.com/oakbas/SWE573/issues/36)    
 ### 3.2. Dependencies
 **Web Application Dependencies**     
 1. Angular-ui/bootstrap Library: This library contains a set of native AngularJS directives based on Bootstrap's markup and CSS.    
